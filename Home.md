@@ -28,3 +28,5 @@ it provides a developer toolkit from which you can build Linux platforms such as
 Linux distributions, software appliances, virtual appliances, containers, cloud
 instances, embedded platforms and so on.
 
+
+* [Project Status](https://github.com/opaquesystems/openkaos/wiki/Status)
