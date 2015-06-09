@@ -30,3 +30,5 @@ instances, embedded platforms and so on.
 
 
 * [Project Status](https://github.com/opaquesystems/openkaos/wiki/Status)
+* [Releases](https://github.com/opaquesystems/openkaos/releases/)
+* [Issues](https://github.com/opaquesystems/openkaos/issues/)
