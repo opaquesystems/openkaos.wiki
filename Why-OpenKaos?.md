@@ -4,4 +4,6 @@ OpenKaos will offer two versions in the coming months.  A version that is free a
 
 
 **Data Security**
+
+
 We have Linode based servers at multiple locations world wide thus allowing us to move data across servers throughout our locations in case of an emergency at any server. This will allow us to constantly support your important data and information even in the case of a problem at a server site that can be foreseen.  The security built into the code as well is a major aspect of our project we pride ourselves in.  # 
