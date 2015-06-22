@@ -1,0 +1,1 @@
+OpenKaos is a great tool to have as a developer as it is lightweight and very secure.  OpenKaos was designed with the user in mind as it is simple to install and run as laid out in our [Readme.md file](https://github.com/opaquesystems/openkaos#building-the-system).
