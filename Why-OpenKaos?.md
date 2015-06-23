@@ -1,9 +1,1 @@
 OpenKaOS is a great tool to have as a developer as it is lightweight and very secure.  OpenKaOS was designed with the user in mind as it is simple to install and run as laid out in our [Readme.md file](https://github.com/opaquesystems/openkaos#building-the-system).  OpenKaOS does not require any certain distribution of Linux although we highly suggest running Fedora 20 or later [(how to install when running Fedora 20 or higher)](https://github.com/opaquesystems/openkaos#system-requirements).  OpenKaOS allows users to eliminate the overhead of running multiple Virtual Machines to run and develop apps on while utilizing the rise of containers in the tech culture [(rise of containers)](http://www.virtualizationpractice.com/survey-shows-container-adoption-rise-31313/).
-
-OpenKaOS will offer two versions in the coming months.  A version that is free and downloadable off of GitHub.  This version will be reliant on the code that is currently up and will not be independently supported by our developers.  We will be offering a version that will be a fully supported snapshot of our code.  This means our developers will be at your disposal when you have any problems with the code.
-
-
-**Data Security**
-
-
-We have Linode based servers at multiple locations world wide thus allowing us to move data across servers throughout our locations in case of an emergency at any server. This will allow us to constantly support your important data and information even in the case of a problem at a server site that can be foreseen.  The security built into the code as well is a major aspect of our project we pride ourselves in.  The code is designed to identify any unknown user and notify the admin of the intrusion.  When this is recognized the other part of the code kicks in and prevents further harm to the data or site.  
