@@ -18,15 +18,15 @@ Virtual Machines (KVM, VMware, Xen etc). OpenKaOS is being used as a base
 platform for Docker and other Linux container based platforms.
 
 
-OpenKaOS is an original Linux project that is not based off of any other Linux Project. 
+OpenKaOS is an original Linux platform that is not based off of any other Linux distribution. 
 OpenKaOS is built from vanilla open source project code, with specially selected patches when
 needed. 
 
 
-OpenKaos is not intended to be a standalone Linux distribution, rather it gives developers 
+OpenKaOS is not intended to be a standalone Linux distribution, rather it gives developers 
 a useful toolkit to use while working with a Linux platform.  You can build a Linux platforms
 such as Linux Distributions, software appliances, virtual appliances, containers, cloud instances and 
-embedded platforms.  Though this isn't the limit to what you can do with OpenKaos.  
+embedded platforms.  Though this isn't the limit to what you can do with OpenKaOS.  
 
 * [Project Status](https://github.com/opaquesystems/openkaos/wiki/Status)
 * [Releases](https://github.com/opaquesystems/openkaos/releases/)
