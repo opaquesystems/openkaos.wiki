@@ -2,9 +2,9 @@
 
 ***
 
-**Current Release** : 4.0.0
+**Current Release** : 4.0.1
 
-**Release Date** : June 9th 2015
+**Release Date** : June 17th 2015
 
 
 Planned changes for 4.0:
